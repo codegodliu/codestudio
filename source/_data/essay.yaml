@@ -1,0 +1,15 @@
+essay_list:
+  - content: ANTL标注平台完成了
+    date: 2022-03-13 18:43
+    video:
+      bilibili: BV1Mb4y1s7Yi
+  - content: 如听仙乐耳暂明
+    date: 2023-10-31 15:32
+    aplayer:
+      server: netease
+      id: 28411277
+  - content:  采菊东篱下，悠然见南山
+    date: 2023-10-31 15:32
+    image:
+      - https://s1.imagehub.cc/images/2024/04/18/245f3361e99dd4995a2968dcdf94ebc3.jpeg #/img/says/says.jpg
+    link: https://572192274.github.io

@@ -1,0 +1,168 @@
+authorinfo:
+  leftTags:
+    - '🤖️ 数码科技爱好者'
+    - '🔍 分享与热心帮助'
+    - '🏠 智能家居小能手'
+  rightTags:
+    - '脚踏实地行动派 🏃'
+    - '团队小组发动机 🧱'
+    - '壮汉人狠话不多 💢'
+  image: '/img/first/my.jpg'
+
+title: 关于本站
+
+contentinfo: # 顶部个人信息展示
+  sup: 你好，很高兴认识你👋
+  name: 我叫masterliu # 名称
+  title: 是一名开发工程师、博主 # 介绍
+  tip: 追求
+  slogan: 源于<br>热爱而去创造
+  mask:
+    - 优秀的产品
+    - 出色的设计
+    - 高效的编程
+    - 人性化的用户体验
+
+skills: # 根据需求添加
+  title: 技能
+  subtitle: 开启创造力
+  tags:
+    - title: C++
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/HTML.png
+      color: '#e9572b'
+    - title: Go
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/JS.png
+      color: '#f7cb4f'
+    - title: MySQL
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/kotlin-logo.svg
+      color: '#ffffff'
+    - title: Redis
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/webpack.png
+      color: '#2e3a41'
+    - title: Git
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/git.png
+      color: '#df5b40'
+    - title: Docker
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/webpack.png
+      color: '#57b6e6'
+    - title: Visual Studio
+      icon: https://npm.elemecdn.com/wleelw-blog-abs@1.0.0/img/icon/vs-logo.svg
+      color: '#ffffff'
+
+careers:
+  title: '生涯'
+  subtitle: '无限进步'
+  items:
+    - school: '计算机技术'
+      major: '学习'
+      color: '#357ef5'
+  image: https://7.isyangs.cn/1/65eb2d10ba24d-1.png
+
+personalities:
+  tips: '性格'
+  title: '调停者'
+  color: '#56a178'
+  type: 'INFP-A'
+  image: https://s1.imagehub.cc/images/2024/04/18/eba22ccd47987646d7511cc446ff1d9f.png #'/img/about/INFP.png'
+  link: 'https://www.16personalities.com/'
+  linkText: '16personalities'
+  typeLink: 'https://www.16personalities.com/ch/infp-人格'
+  typeName: '调停者'
+  myphoto: /img/first/my.jpg
+
+motto:
+  title: 座右铭
+  prefix: 事了拂衣去，
+  content: 深藏功与名。
+expertise:
+  title: 特长
+  prefix: 计算机、数学、历史
+  specialist: 追赶者
+  content: 学习能力
+  level: MAX
+
+game1:
+  title: '爱好游戏'
+  img: https://7.isyangs.cn/1/65eb2d8954aac-1.png
+  icon: 'fas fa-gamepad'
+  subtitle: 'QQ飞车'
+  tips_left: 传奇车神
+  tips_right: 冰魄
+
+game2:
+  title: '爱好游戏'
+  img: https://7.isyangs.cn/1/65eb2e0383970-1.png
+  subtitle: 纸嫁衣
+  icon: 'fas fa-dice-d20'
+  tips_right: '宁子服'
+
+likes:
+  - type: like-technology
+    bg: https://s1.imagehub.cc/images/2024/04/18/1309122604f5536475f9be0fc8103848.webp #/img/about/goujian.jpg # https://7.isyangs.cn/1/65eb2e3d6616b-1.png
+    tips: 关注偏好
+    title: 历史
+    subtips: 理工男
+  - type: like-music
+    bg: https://7.isyangs.cn/1/65eb2e5f85132-1.png
+    tips: 文章数据
+    title: 文章统计
+    subtips: 跟 masterliu 遨游数据
+    button: true
+    button_text: 文章统计
+    button_link: /charts/
+
+tj: # 统计
+  url: https://v6-widget.51.la/v6/3I4rPmjJIMllR8AC/quote.js?theme=#1690FF,#333333,#999999,#333333,#FFFFFF,#1690FF,14&col=true&f=14&display=0,1,1,1,1,1,1,1 # https://v6-widget.51.la/v6/3F15j2vtdTo7PPcN/quote.js # 需要到51la官网注册自行获取
+  img: https://7.isyangs.cn/1/65eb2e9109826-1.png # 背景
+
+oneself: # 按需填写
+  location: '中国，湖北省' # 所在位置
+  birthYear: '1997' # 生日
+  university: '哈尔滨理工大学' # 毕业学校
+  major: '计算机技术' # 专业
+  occupation: '开发工程师' # 职位
+  map: # 你所在位置的地图
+    light: https://s1.imagehub.cc/images/2024/04/18/1ca317a25f5324fad5e1caef96e145be.jpeg #/img/about/daymap.jpg # 白天
+    dark: https://s1.imagehub.cc/images/2024/04/18/5b5ad62f5e8b2cc81a802804f10898bd.jpeg #/img/about/nightmap.jpg # 夜晚
+
+#自定义
+cause:
+  tip: 心路历程
+  title: 为什么建站？
+  content:
+    <br>创建这个站的时候，想要就是能够有一个自己能够<b>积累知识、积累兴趣</b>的地方。和他人分享，会让这些成为积累和沉淀。如果能够帮助到更多的人，帮助更多人解决问题，那一定是非常棒的事情。
+    <br>
+    与大多数垂直类的技术博客不同，这里的种类会非常的繁杂，有<b>技能的教程干货</b>、有<b>生活上的吐槽和妙招</b>、有<b>话题上的思考和想法</b>。一般我研究什么、发现了什么都会分享在这里。
+    <br>
+    这些就是创造这个小站的本意，<b>也是我分享生活的方式</b>。有幸能和你相遇在这里，相信我们能共同留下一段美好记忆。
+    <br>
+
+tenyear:
+  tips: 十年之约
+  title: 一个人的寂寞，一群人的狂欢。
+  start: 2024年04月10日
+  end: 2034年04月10日
+
+award:
+  enable: true
+  description: 感谢赞赏的人，因为你们，让我感受到写博客这件事情能够给你们创造了价值。这会让我在这条路上走得更远。
+  tips: 总金额：¥ {sum}，将全部用于博客的维护和更新。 # 必须带 {sum}，否则无法显示总金额
+rewardList: # 底部捐赠
+  - name: 猪猪
+    money: 520
+    vip: true
+    time: 2024-04-10
+  - name: 伟哥
+    money: 100
+    time: 2024-04-10
+  - name: 陆博
+    money: 200
+    time: 2024-04-10
+    vip: true
+  - name: 熊熊
+    money: 50
+    time: 2024-04-11
+  - name: 晴天
+    money: 30
+    vip: true
+    time: 2024-04-10
